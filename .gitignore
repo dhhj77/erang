@@ -2,6 +2,7 @@
 Thumbs.db
 *.log
 .firebase/
+.netlify
 .env
 .env.local
 node_modules/
